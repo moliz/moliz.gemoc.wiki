@@ -13,7 +13,7 @@ Introduction
 This tutorial demonstrates how to use xMOF in GEMOC Studio for developing executable domain-specific modeling languages (xDSMLs) and executing models.
 For this, it will show you how to make the predefined FSM language, a simple Ecore-based language for defining finite state machines, executable with xMOF, and how to execute and debug FSM models.
 To achieve this, you will learn how to perform the following steps:
-
+<br/>
 <br />
 <ol>
 <li>[[Setup GEMOC Studio with xMOF|Tutorial#1-setup-gemoc-studio-with-xmof]]</a></li>
@@ -38,11 +38,8 @@ This tutorial explains in-depth how to:
 -->
 
 The complete FSM example is also provided together with the xMOF component of GEMOC Studio.
-In the end of the tutorial, you find instructions on <a href="https://www.blogger.com/blogger.g?blogID=6672717859117576148#downloadexample">how to install the example</a>.
-<br />
-<a href="https://www.blogger.com/null" name="setup"></a>
+In the end of the tutorial, you find instructions on [[how to install the example |Tutorial#getting-the-complete-example]]
 
-<br />
 <h2>
 1. Setup GEMOC Studio with xMOF</h2>
 For setting up GEMOC Studio, download the latest version of GEMOC Studio from <a href="http://gemoc.org/download.html">gemoc.org</a>. 
@@ -63,10 +60,7 @@ To install it, open the menu <i>Help</i> and select <i>Install Additional GEMOC 
 After selecting the component <i>GEMOC xMOF Engine</i>, hit the <i>Finish</i> button.
 Confirm the <i>Install</i> and <i>Install Details</i> dialogs by hitting <i>Next</i>, read and accept the license agreement and hit <i>Finish</i>.
 Confirm the warning about installing unsigned content and restart GEMOC Studio.
-<br />
-<a href="https://www.blogger.com/null" name="fsm"></a>
 
-<br />
 <h2>
 2. Import the FSM Language</h2>
 The FSM language is a simple language for defining finite state machines.
@@ -115,10 +109,7 @@ It depicts states as circles and transitions as edges with their <i>input</i> / 
 <a href="https://4.bp.blogspot.com/-di6dEIOhooE/WOvKhLeNBjI/AAAAAAAACH4/mFLVSTj3vdwSWEpdals_NOO8SHcdZLJ6ACEw/s1600/C1_3.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="224" src="https://4.bp.blogspot.com/-di6dEIOhooE/WOvKhLeNBjI/AAAAAAAACH4/mFLVSTj3vdwSWEpdals_NOO8SHcdZLJ6ACEw/s320/C1_3.PNG" width="148" /></a></div>
 <br />
 The example shows a simple finite state machine that accepts the input String “HELLO!” and produces the output String “WORLD!”.
-<br />
-<a href="https://www.blogger.com/null" name="xmofproject"></a>
 
-<br />
 <h2>
 3. Create an xMOF Project</h2>
 To make the FSM language executable, we have to first create a new xMOF project for the FSM language.
@@ -398,7 +389,6 @@ TODO: Complete after UI-action for adding Steps is done.
 
 
 
-<a href="https://www.blogger.com/null" name="xmofcode"></a>
 <br />
 <h2>
 5. Generate Code for an xMOF Model</h2>
@@ -428,7 +418,7 @@ The generation of the Java code an the xDSML project can be also achieved in one
 
 
 
-<a href="https://www.blogger.com/null" name="animator"></a>
+
 <br />
 <h2>
 7. Create an Animator Project</h2>
@@ -508,7 +498,7 @@ For the label expressions of the basic shapes of <i>AcceptedString</i> and <i>Pr
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://2.bp.blogspot.com/-O9NfmR1CLPE/WOv2Zlhb7AI/AAAAAAAACK4/L6OL-5NJ8Mco0SZNC90y6y4uTwI5EXb7QCLcB/s1600/lable.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="175" src="https://2.bp.blogspot.com/-O9NfmR1CLPE/WOv2Zlhb7AI/AAAAAAAACK4/L6OL-5NJ8Mco0SZNC90y6y4uTwI5EXb7QCLcB/s400/lable.PNG" width="400" /></a></div>
 <br />
-<a href="https://www.blogger.com/null" name="modelingworkbench"></a>
+
 
 <br />
 <h2>
@@ -542,7 +532,7 @@ Open it by double-clicking.
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://3.bp.blogspot.com/-vM84S7T1_1E/WOv42GsUu8I/AAAAAAAACLQ/u9m_q-6RmUQzgF3c-NURhz-aYU4sLXrZACLcB/s1600/DisplayExample.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="208" src="https://3.bp.blogspot.com/-vM84S7T1_1E/WOv42GsUu8I/AAAAAAAACLQ/u9m_q-6RmUQzgF3c-NURhz-aYU4sLXrZACLcB/s400/DisplayExample.PNG" width="400" /></a></div>
 <br />
-<a href="https://www.blogger.com/null" name="execute"></a>
+
 
 <br />
 <h2>
