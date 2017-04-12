@@ -1,3 +1,5 @@
+
+<h1>Language Design & Model Execution with xMOF and GEMOC Studio</h1>
 By Tobias Ortmayr and <a href="https://www.big.tuwien.ac.at/people/tmayerhofer/">Tanja Mayerhofer</a><br />
 <!--
 <div class="separator" style="clear: both; text-align: center;">
