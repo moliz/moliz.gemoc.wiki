@@ -16,15 +16,15 @@ To achieve this, you will learn how to perform the following steps:
 
 <br />
 <ol>
-<li><a href="https://www.blogger.com/blogger.g?blogID=6672717859117576148#setup">Setup GEMOC Studio with xMOF</a></li>
-<li><a href="https://www.blogger.com/blogger.g?blogID=6672717859117576148#fsm">Import the (not yet executable) FSM language</a></li>
-<li><a href="https://www.blogger.com/blogger.g?blogID=6672717859117576148#xmofproject">Create an xMOF project for the FSM language</a></li>
-<li><a href="https://www.blogger.com/blogger.g?blogID=6672717859117576148#xmofmodel">Define the execution semantics of the FSM language with xMOF</a></li>
-<li><a href="https://www.blogger.com/blogger.g?blogID=6672717859117576148#xmofcode">Generate code for the FSM xMOF model</a></li>
-<li><a href="https://www.blogger.com/blogger.g?blogID=6672717859117576148#xdsmlproject">Create an xDSML project for the FSM language</a></li>
-<li><a href="https://www.blogger.com/blogger.g?blogID=6672717859117576148#animator">Create an animator project for the FSM language</a></li>
-<li><a href="https://www.blogger.com/blogger.g?blogID=6672717859117576148#modelingworkbench">Launch the modeling workbench for the FSM language</a></li>
-<li><a href="https://www.blogger.com/blogger.g?blogID=6672717859117576148#execute">Execute an FSM model</a></li>
+<li>[[Setup GEMOC Studio with xMOF|Tutorial#1-setup-gemoc-studio-with-xmof]]</a></li>
+<li>[[Import the (not yet executable) FSM language|Tutorial#2-import-the-fsm-language]]</a></li>
+<li>[[Create an xMOF project for the FSM language|Tutorial#3-create-an-xmof-project]]</li>
+<li>[[Define the execution semantics of the FSM language with xMOF|Tutorial#4-define-the-execution-semantics-of-fsm-with-xmof]]</li>
+<li>[[Generate code for the FSM xMOF model|Tutorial#5-generate-code-for-an-xmof-model]]</li>
+<li>[[Create an xDSML project for the FSM language|Tutorial#6-create-an-xdsml-project]]</li>
+<li>[[Create an animator project for the FSM language|Tutorial#7-create-an-animator-project]]</li>
+<li>[[Launch the modeling workbench for the FSM language|Tutorial#8-launch-the-modeling-workbench]]</li>
+<li>[[Execute an FSM model|Tutorial#9-execute-an-fsm-model]]</li>
 </ol>
 <!-- 
 It relies on the predefined FSM language, which is a simple Ecore-based language for defining finite state machines.
