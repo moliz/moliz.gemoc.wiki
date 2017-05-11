@@ -1,10 +1,6 @@
 
 <h1>Language Design & Model Execution with xMOF and GEMOC Studio</h1>
 By Tobias Ortmayr and <a href="https://www.big.tuwien.ac.at/people/tmayerhofer/">Tanja Mayerhofer</a><br />
-<!--
-<div class="separator" style="clear: both; text-align: center;">
-<a href="https://1.bp.blogspot.com/-_sfd6_0O58A/WOwZuTwc0SI/AAAAAAAACL4/08qGwAstlh8PeqDK01gRXeXB0PQ4QJFogCEw/s1600/DebugExe.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="222" src="https://1.bp.blogspot.com/-_sfd6_0O58A/WOwZuTwc0SI/AAAAAAAACL4/08qGwAstlh8PeqDK01gRXeXB0PQ4QJFogCEw/s400/DebugExe.PNG" width="400" /></a></div>
--->
 
 <br />
 <h2>
@@ -13,8 +9,7 @@ Introduction
 This tutorial demonstrates how to use xMOF in GEMOC Studio for developing executable domain-specific modeling languages (xDSMLs) and executing models.
 For this, it will show you how to make the predefined FSM language, a simple Ecore-based language for defining finite state machines, executable with xMOF, and how to execute and debug FSM models.
 To achieve this, you will learn how to perform the following steps:
-<br/>
-<br />
+
 <ol>
 <li>[[Setup GEMOC Studio with xMOF|Tutorial#1-setup-gemoc-studio-with-xmof]]</a></li>
 <li>[[Import the (not yet executable) FSM language|Tutorial#2-import-the-fsm-language]]</a></li>
@@ -26,19 +21,9 @@ To achieve this, you will learn how to perform the following steps:
 <li>[[Launch the modeling workbench for the FSM language|Tutorial#8-launch-the-modeling-workbench]]</li>
 <li>[[Execute an FSM model|Tutorial#9-execute-an-fsm-model]]</li>
 </ol>
-<!-- 
-It relies on the predefined FSM language, which is a simple Ecore-based language for defining finite state machines.
-This tutorial explains in-depth how to:
-
-<ul>
-<li>Create an xMOF project and specify the execution semantics of the FSM language</li>
-<li>Create a Sirius-based animator project to display the execution state of FSM models in debugging sessions</li>
-<li>Execute and debug FSM models</li>
-</ul>
--->
 
 The complete FSM example is also provided together with the xMOF component of GEMOC Studio.
-In the end of the tutorial, you find instructions on [[how to install the example |Tutorial#getting-the-complete-example]]
+In the end of the tutorial, you find instructions on [[how to install the example |Tutorial#getting-the-complete-example]].
 
 <h2>
 1. Setup GEMOC Studio with xMOF</h2>
@@ -77,7 +62,7 @@ The EMF projects implementing the FSM language can be downloaded as an archive f
 Import the FSM Implementation Projects</h3>
 For importing the downloaded projects, open the menu <i>File</i> and select <i>Import..</i>. 
 In the opening <i>Import</i> wizard, select <i>General</i> / <i>Existing Projects into Workspace</i>.
-Chose the downloaded archive file <i>fsa-tutorial.zip</i> under the option <i>Select archive file</i> and select all projects located in the directory <i>language_workbench</i>.
+Choose the downloaded archive file <i>fsa-tutorial.zip</i> under the option <i>Select archive file</i> and select all projects located in the directory <i>language_workbench</i>.
 <br />
 <br />
 <div class="separator" style="clear: both; text-align: center;">
@@ -120,7 +105,7 @@ First, check that the current perspective is "xDSML" (top right of Eclipse frame
 </p>
 -->
 
-To create a new xMOF project, open the menu <i>File</i> and select <i>New</i> &amp;gt <i>Other...</i>.
+To create a new xMOF project, open the menu <i>File</i> and select <i>New</i> &gt; <i>Other...</i>.
 Select in the category <i>xMOF</i> the entry <i>xMOF Project</i>.
 <br />
 <br />
@@ -148,7 +133,7 @@ Confirm the input by hitting the <i>Next</i> button.
 </div>
 <br />
 On the next page <i>Ecore Metamodel File</i>, you have to select the Ecore model defining the abstract syntax of your language.
-For this, click on <i>Browse Workspace</i>, unfold the project <i>org.modelexecution.xmof.examples.fsm</i>, select the file <i>fsm.ecore</i> and hit <i>OK</i>.
+For this, click on <i>Browse Workspace</i>, unfold the project <i>org.modelexecution.xmof.examples.fsm</i> and its contained folder <i>model</i>, select the file <i>fsm.ecore</i> and hit <i>OK</i>.
 
 <!--
 <div class="separator" style="clear: both; text-align: center;">
@@ -208,7 +193,8 @@ To achieve the desired execution behavior we need a way to define the currently 
 In addition, we also need to store information about the accepted input sequence of Strings. 
 This is referred to as the <i>runtime state</i> of a finite state machine.
 <br />
-To define the runtime state of an FSM model, we therefore extend the configuration class <i>FSMLConfiguration</i> with a reference <i>currentState</i> to the <i>State</i> class, and the multi-valued String attributes <i>producedSeq</i> and <i>acceptedSeq</i>.
+To define the runtime state of an FSM model, we therefore extend the configuration class <i>FSMLConfiguration</i> with a reference <i>currentState</i> to the <i>State</i> class, and the multi-valued String attributes <i>producedSequence</i> and <i>acceptedSequence</i>.
+Note that the property <i>unique</i> of the attributes <i>producedSequence</i> and <i>acceptedSequence</i> has to be set to <i>false</i> to allow duplicate elements in the sequences.
 <br />
 <br />
 <div class="separator" style="clear: both; text-align: center;">
@@ -228,7 +214,7 @@ Note that the property <i>unique</i> of this attribute has to be set to <i>false
 <br />
 <h4>
 Input Parameters</h4>
-Finally, we have to define that an input String sequence, i.e., an instance of the newly defined class <i>Input</i>, has to be provided for executing an FSML model.
+Finally, we have to define that an input String sequence, i.e., an instance of the newly defined class <i>Input</i>, has to be provided for executing an FSM model.
 To do that, we have to add an input parameter to the <i>main</i> operation that was automatically added to the main class of our FSM language <i>FSMConfiguration</i>.
 <br />
 To add this input parameter right-click on the operation <i>main</i> and select <i>New Child</i> &gt; <i>DirectedParameter</i>. 
@@ -293,7 +279,7 @@ Detailed descriptions of action types and other UML node types can be found in t
 <br />
 The modeling of the <i>main</i> activity is covered in detail in this tutorial. 
 For the other activities only the final activity diagrams are shown.
-Information on <a href="https://www.blogger.com/blogger.g?blogID=6672717859117576148#downloadexample">how to install the complete example</a> are given in the end of the tutorial.
+Information on [[how to install the complete example |Tutorial#getting-the-complete-example]] is given in the end of the tutorial.
 <br />
 <h4>
 <i>main</i> Activity</h4>
@@ -423,7 +409,8 @@ The generation of the Java code an the xDSML project can be also achieved in one
 <h2>
 7. Create an Animator Project</h2>
 After completing the previous steps, you can already execute FSM models. 
-If you are not interested in animating executing FSM models, you can skip this step and proceed with <a href="https://www.blogger.com/blogger.g?blogID=6672717859117576148#execute">Step 9</a>.
+If you are not interested in animating executing FSM models, you can skip this step and proceed with 
+[[Step 8|Tutorial#8-launch-the-modeling-workbench]].
 <br />
 <h3>
 Desired Animation</h3>
@@ -439,7 +426,7 @@ During the execution of an FSM model, we want to visualize:
 <h3>
 Add Animation Layer</h3>
 To implement the desired animation, we first need to add an animation layer and corresponding animation service classes to the Sirius viewpoint specification model.
-For this, open the Sirius viewpoint specification model of the FSM language <i>fsm.odesign</i> located in the project <i>org.modelexecution.xmof.examples.fsm.design</i>.
+For this, open the Sirius viewpoint specification model of the FSM language <i>fsm.odesign</i> located in the project <i>org.modelexecution.xmof.examples.fsm.design</i> in the folder <i>description</i>.
 Right-click on the <i>FSMDiagram</i> element and select <i>xMOF</i> &gt; <i>Add Animation Layer</i>.
 This adds a dedicated layer called <i>Animation</i> to the diagram and initializes the <i>FsmdiagramAnimationServices</i> class.
 
@@ -469,7 +456,18 @@ In the Sirius specification editor navigate to the <i>Animation</i> layer.
 Then right-click on <i>Style customizations</i> and select <i>New Customization</i> &gt; <i>Style Customization</i>. 
 As predicate expression for this customization define <i>[self.containingFSM.oclAsType(fsmConfiguration::FSMConfiguration).currentState=self/]</i>.
 Then right-click on the the style customization and select <i>New Customization</i> &gt; <i>Property Customization (by selection)</i> and set the
-property values as shown below: 
+property values as follows:
+
+<ul>
+<li>Applied On: </li>
+   <ul>
+   <li><i>fsm &gt; fsm &gt; FSMDiagram &gt; Default &gt; FSM &gt; State &gt; Conditional Style [self.containingFSM.initialState=self/] &gt; Ellipse blue<i></li>
+   <li><i>fsm &gt; fsm &gt; FSMDiagram &gt; Default &gt; FSM &gt; State &gt; Ellipse gray</i></li>
+   </ul>
+<li>Property Name: <i>color</i></li>
+<li>Value Selection: <i>red</i></li>
+
+</ul> 
 
 <br />
 <br />
@@ -478,23 +476,68 @@ property values as shown below:
 <br />
 <h3>
  Extend Animation Layer to Display Information on the Accepted and Produced String Sequences</h3>
-To display the accepted and produced Strings, we create a container mapping called <i>ExecutionInfo</i> in the <i>Animation</i> layer and contained node mappings called <i>AcceptedString</i> and <i>ProducedString</i> as shown below. 
-For these mappings set the property <i>Domain Class</i> to <i>fsm.Fsm</i> and the <i>Semantic Candidate Expression</i> to <i>[self/]</i>. 
-In addition, change the property <i>Child Representation</i> of <i>ExecutionInfo</i> to <i>list</i>.
-<br />
-<br />
+
+To display the accepted and produced Strings, we create a container mapping called <i>ExecutionInfo</i> in the <i>Animation</i> layer with two sub nodes.
+For this, right-click on the <i>Animation</i> layer and select <i>New Diagram Element</i> &gt; <i>Container</i>.
+Set the following properties for the new <i>Container</i> element:
+
+<ul>
+<li>Id: <i>ExecutionInfo</i></li>
+<li>Domain Class: <i>fsm.FSM</i></li>
+<li>Semantic Candidate Expression: <i>[self/]</i></li>
+<li>Children Presentation: <i>List</i></li>
+</ul>
+
+Add a <i>Gradient</i> style to the <i>Container</i> element by right-clicking on the <i>ExecutionInfo</i> element and selecting <i>New Style</i> &gt; <i>Gradient</i>.
+Set the following properties:
+
+<ul>
+<li>Show Icon: <i>false</i> (not checked)</li>
+<li>Label Expression: <i>[self.name+ 'execution status:'/]</i></li>
+</ul>
+
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://2.bp.blogspot.com/-KIdVgJYvsa8/WOv2AOvAIcI/AAAAAAAACK0/h2F1PnPxOPM28hLwt52ZH09dYCTP02aUwCLcB/s1600/executionInfo.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="286" src="https://2.bp.blogspot.com/-KIdVgJYvsa8/WOv2AOvAIcI/AAAAAAAACK0/h2F1PnPxOPM28hLwt52ZH09dYCTP02aUwCLcB/s400/executionInfo.PNG" width="400" /></a></div>
-<br />
-For the label expressions of the basic shapes of <i>AcceptedString</i> and <i>ProducedString</i> use the following values:
 
-<br />
+Now we add two sub nodes to the <i>ExecutionInfo</i> container element for displaying the accepted and produced Strings.
+For creating each one, right-click on the <i>ExecutionInfo</i> element and select <i>New Diagram Element</i> &gt; <i>Sub Node</i>.
+
+Set the following properties:
 <ul>
-<li><i>['Accepted String: '+self.getAcceptedString()/]</i></li>
-<li><i>['Produced String: '+self.getProducedString()/]</i></li>
+<li>Sub node for accepted String:
+  <ul>
+  <li>Id: <i>AcceptedString</i></li>
+  <li>Domain Class: <i>fsm.FSM</i></li>
+  <li>Semantic Candidate Expression: <i>[self/]</i></li>
+  </ul>
+</li>
+<li>Sub node for produced String:
+  <ul>
+  <li>Id: <i>ProducedString</i></li>
+  <li>Domain Class: <i>fsm.FSM</i></li>
+  <li>Semantic Candidate Expression: <i>[self/]</i></li>
+  </ul>
+</li>
 </ul>
-<br />
-<br />
+
+Add to both sub node a <i>Basic Shape</i> style by right-clicking on them and selecting <i>New Style</i> &gt; <i>Basic Shape</i>.
+Set the following properties of the created <i>Basic Shape</i> styles:
+
+<ul>
+<li>Basic shape style of sub node for accepted String:
+  <ul>
+  <li>Show Icon: <i>false</i> (not checked)</li>
+  <li>Label Expression: <i>['Accepted String: '+self.getAcceptedString()/]</i></li>
+  </ul>
+</li>
+<li>Basic shape style of sub node for produced String:
+  <ul>
+  <li>Show Icon: <i>false</i> (not checked)</li>
+  <li>Label Expression: <i>['Produced String: '+self.getProducedString()/]</i></li>
+  </ul>
+</li>
+</ul>
+
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://2.bp.blogspot.com/-O9NfmR1CLPE/WOv2Zlhb7AI/AAAAAAAACK4/L6OL-5NJ8Mco0SZNC90y6y4uTwI5EXb7QCLcB/s1600/lable.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="175" src="https://2.bp.blogspot.com/-O9NfmR1CLPE/WOv2Zlhb7AI/AAAAAAAACK4/L6OL-5NJ8Mco0SZNC90y6y4uTwI5EXb7QCLcB/s400/lable.PNG" width="400" /></a></div>
 <br />
@@ -503,7 +546,7 @@ For the label expressions of the basic shapes of <i>AcceptedString</i> and <i>Pr
 <br />
 <h2>
 8. Launch the Modeling Workbench</h2>
-Now we have completely implemented the executable FSM language and a corresponding animator, and are ready to execute and debug FSM models.
+Now we have completely implemented the executable FSM language (and a corresponding animator if you have followed Step 7), and are ready to execute and debug FSM models.
 For this, we start the FSM modeling workbench.
 Expand the <i>Run</i> control in the menu bar and select <i>Run Configurations...</i>.
 <br />
@@ -522,7 +565,8 @@ For this, open the menu <i>File</i>, select <i>Import...</i> &gt; <i>General</i>
 <br />
 The imported project contains the introduced <i>Hello World</i> example and another example defining a finite state machine for traffic lights.
 To open an example model make sure that you are in the <i>Modeling</i> perspective. 
-The perspective can be changed with the menu <i>Window</i> &nbsp; &gt; <i>Open Perspective</i> &nbsp; &gt; <i>Others</i>.
+The perspective can be changed with the menu <i>Window</i> &gt; <i>Perspective</i> &gt; <i>Open Perspective</i> &gt; <i>Others</i>.
+Select <i>Modeling</i> and hit <i>OK</i>.
 <br />
 Open the Hello World example by double-clicking on the <i>HelloWorld.aird</i> file.
 Then, expand the aird file until the <i>FSMDiagram</i> appears.
@@ -558,6 +602,7 @@ Double-click on <i>xMOF Executable Model</i>.
 Change the  name of the new configuration to <i>HelloWorld</i>.
 Select <i>HelloWorld.fsm</i> as the model to execute and <i>HelloWorld.parameters1.xmi</i> as the initialization model.
 Select the melange language <i>org.modelexecution.xmof.examples.fsm.Fsm</i> and the animator <i>HelloWorld.aird</i>.
+Make sure to check the box <i>Break at start</i>.
 Finally, click on <i>Debug</i>.
 <br />
 <br />
@@ -571,9 +616,9 @@ Click on <i>Yes</i> and the debugging perspective will be opened.
 Interact with the debugging model using the usual Eclipse debug commands.
 Use the control <i>Step Into</i> from the menu bar to execute the Hello World model step-by-step.
 The model will be animated showing the currently active state, the processed input Strings and the produced output Strings.
-The <i>stack trace</i> view shows the next execution step to be performed and the <i>variables</i> view shows the current values of the different model elements.
+The <i>Debug</i> view shows the next execution step to be performed and the <i>Variables</i> view shows the current values of the different model elements.
 <br />
-Below you can see the animation of the model after stepping three times. 
+Below you can see the animation of the model after stepping six times. 
 <br />
 <br />
 <div class="separator" style="clear: both; text-align: center;">
@@ -590,7 +635,7 @@ The complete FSM example is delivered with the xMOF component of GEMOC Studio.
 To install it open the <i>File</i> menu, select <i>New</i> &gt; <i>Other...</i> &gt; <i>Examples</i> / <i>xMOF Language Examples</i> / <i>xMOF FSM Language</i>, and hit <i>Finish</i>.
 All projects implementing the FSM language will be imported in your language workbench.
 <br />
-In the same way you can also import the sample model project.
+In the same way you can also import the sample model project in the modeling workbench.
 Open the <i>File</i> menu, select <i>New</i> &gt; <i>Other...</i> &gt; <i>Examples</i> / <i>xMOF Modeling Examples</i> / <i>Model Example for xMOF FSM Language</i>, and hit <i>Finish</i>.
 <br />
 <br />
