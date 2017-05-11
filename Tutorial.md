@@ -571,6 +571,33 @@ For this, we extend the class <i>FsmdiagramAnimationServices</i> with two simple
 </p>
 
 <p>
+Code:
+</p>
+
+`
+	public String getAcceptedString(EObject object){
+		String result="";
+		if (object instanceof FSMConfiguration){
+			for (String s : ((FSMConfiguration) object).getAcceptedSequence()) {
+				result = s + result;
+			}
+		}
+		return result;
+	}
+	
+
+	public String getProducedString(EObject object){
+		String result="";
+		if (object instanceof FSMConfiguration){
+			for (String s : ((FSMConfiguration) object).getProducedSequence()) {
+				result = s + result;
+			}
+		}
+		return result;
+	}
+`
+
+<p>
 Note that after adding the methods you may get some import errors which can be easily resolved with the Eclipse Quickfix feature.
 </p>
 
