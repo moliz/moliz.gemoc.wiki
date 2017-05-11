@@ -429,35 +429,38 @@ During the execution of an FSM model, we want to visualize:
 <li>The String sequence that the FSM has accepted so far</li>
 <li>The String sequence that the FSM has produced so far</li>
 </ul>
-<br />
-<h3>
-Add Animation Layer</h3>
+
+<h3>Add Animation Layer</h3>
+<p>
 To implement the desired animation, we first need to add an animation layer and corresponding animation service classes to the Sirius viewpoint specification model.
 For this, open the Sirius viewpoint specification model of the FSM language <i>fsm.odesign</i> located in the project <i>org.modelexecution.xmof.examples.fsm.design</i> in the folder <i>description</i>.
 Right-click on the <i>FSMDiagram</i> element and select <i>xMOF</i> &gt; <i>Add Animation Layer</i>.
 This adds a dedicated layer called <i>Animation</i> to the diagram and initializes the <i>FsmdiagramAnimationServices</i> class.
+</p>
 
-<br />
-<br />
+<p>
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://3.bp.blogspot.com/-3nUL-sZN1s0/WOvzZS-6KaI/AAAAAAAACKc/x5hPn4sC4ec5F4Fot8LlKWnXznimwqaWwCLcB/s1600/Animator_AddLayer.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="173" src="https://3.bp.blogspot.com/-3nUL-sZN1s0/WOvzZS-6KaI/AAAAAAAACKc/x5hPn4sC4ec5F4Fot8LlKWnXznimwqaWwCLcB/s400/Animator_AddLayer.PNG" width="400" /></a></div>
-<br />
-<h3>
-Extend Animation Service Class</h3>
+</p>
+
+<h3>Extend Animation Service Class</h3>
+<p>
 To display the produced and accepted String sequences we need simple methods that concatenate all elements of the sequence to one single String. 
 In addition, the order needs to be reversed as the elements are added in last-in/first-out order during execution.
 <br />
 For this, we extend the class <i>FsmdiagramAnimationServices</i> with two simple service methods as shown below:
-<br />
-<br />
-<br />
+</p>
+
+<p>
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://3.bp.blogspot.com/-hFX-qXZLMj8/WO1NoDL7luI/AAAAAAAAJqc/I73jUm41brAcmnlaH0fudA74ddDChWMEACLcB/s1600/ServiceExtension.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="375" src="https://3.bp.blogspot.com/-hFX-qXZLMj8/WO1NoDL7luI/AAAAAAAAJqc/I73jUm41brAcmnlaH0fudA74ddDChWMEACLcB/s400/ServiceExtension.PNG" width="400" /></a></div>
-<br />
+</p>
+
+<p>
 Note that after adding the methods you may get some import errors which can be easily resolved with the Eclipse Quickfix feature.
-<br />
-<h3>
-Extend Animation Layer to Highlight the Current State</h3>
+</p>
+
+<h3>Extend Animation Layer to Highlight the Current State</h3>
 <p>
 To display the currently active state in red color, we can use a style customization. 
 In the Sirius specification editor navigate to the <i>Animation</i> layer. 
@@ -482,34 +485,43 @@ Then right-click on the the style customization and select <i>New Customization<
 </ul> 
 </p>
 
+<p>
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://2.bp.blogspot.com/-2eLGoZLF6Do/WOv1GBD967I/AAAAAAAACKs/arsvYwelXg4s5gnqF24X6SWv365sdy7SgCLcB/s1600/StyleCustomization.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="290" src="https://2.bp.blogspot.com/-2eLGoZLF6Do/WOv1GBD967I/AAAAAAAACKs/arsvYwelXg4s5gnqF24X6SWv365sdy7SgCLcB/s400/StyleCustomization.PNG" width="400" /></a></div>
-<br />
-<h3>
- Extend Animation Layer to Display Information on the Accepted and Produced String Sequences</h3>
+</p>
 
+<h3>Extend Animation Layer to Display Information on the Accepted and Produced String Sequences</h3>
+
+<p>
 To display the accepted and produced Strings, we create a container mapping called <i>ExecutionInfo</i> in the <i>Animation</i> layer with two sub nodes.
 For this, right-click on the <i>Animation</i> layer and select <i>New Diagram Element</i> &gt; <i>Container</i>.
 Set the following properties for the new <i>Container</i> element:
+</p>
 
+<p>
 <ul>
 <li>Id: <i>ExecutionInfo</i></li>
 <li>Domain Class: <i>fsm.FSM</i></li>
 <li>Semantic Candidate Expression: <i>[self/]</i></li>
 <li>Children Presentation: <i>List</i></li>
 </ul>
-
-Add a <i>Gradient</i> style to the <i>Container</i> element by right-clicking on the <i>ExecutionInfo</i> element and selecting <i>New Style</i> &gt; <i>Gradient</i>.
-Set the following properties:
-
-<ul>
-<li>Show Icon: <i>false</i> (not checked)</li>
-<li>Label Expression: <i>[self.name+ 'execution status:'/]</i></li>
-</ul>
+</p>
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://2.bp.blogspot.com/-KIdVgJYvsa8/WOv2AOvAIcI/AAAAAAAACK0/h2F1PnPxOPM28hLwt52ZH09dYCTP02aUwCLcB/s1600/executionInfo.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="286" src="https://2.bp.blogspot.com/-KIdVgJYvsa8/WOv2AOvAIcI/AAAAAAAACK0/h2F1PnPxOPM28hLwt52ZH09dYCTP02aUwCLcB/s400/executionInfo.PNG" width="400" /></a></div>
+</p>
+
+<p>
+Add a <i>Gradient</i> style to the <i>Container</i> element by right-clicking on the <i>ExecutionInfo</i> element and selecting <i>New Style</i> &gt; <i>Gradient</i>.
+Set the following properties:
+</p>
+
+<p>
+<ul>
+<li>Show Icon: <i>false</i> (not checked)</li>
+<li>Label Expression: <i>[self.name+ 'execution status:'/]</i></li>
+</ul>
 </p>
 
 <p>
