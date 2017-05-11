@@ -3,13 +3,15 @@
 By Tobias Ortmayr and <a href="https://www.big.tuwien.ac.at/people/tmayerhofer/">Tanja Mayerhofer</a><br />
 
 <br />
-<h2>
-Introduction
-</h2>
+<h2>Introduction</h2>
+
+<p>
 This tutorial demonstrates how to use xMOF in GEMOC Studio for developing executable domain-specific modeling languages (xDSMLs) and executing models.
 For this, it will show you how to make the predefined FSM language, a simple Ecore-based language for defining finite state machines, executable with xMOF, and how to execute and debug FSM models.
 To achieve this, you will learn how to perform the following steps:
+</p>
 
+<p>
 <ol>
 <li>[[Setup GEMOC Studio with xMOF|Tutorial#1-setup-gemoc-studio-with-xmof]]</a></li>
 <li>[[Import the (not yet executable) FSM language|Tutorial#2-import-the-fsm-language]]</a></li>
@@ -21,9 +23,12 @@ To achieve this, you will learn how to perform the following steps:
 <li>[[Launch the modeling workbench for the FSM language|Tutorial#8-launch-the-modeling-workbench]]</li>
 <li>[[Execute an FSM model|Tutorial#9-execute-an-fsm-model]]</li>
 </ol>
+</p>
 
+<p>
 The complete FSM example is also provided together with the xMOF component of GEMOC Studio.
 In the end of the tutorial, you find instructions on [[how to install the example |Tutorial#getting-the-complete-example]].
+</p>
 
 <h2>
 1. Setup GEMOC Studio with xMOF</h2>
