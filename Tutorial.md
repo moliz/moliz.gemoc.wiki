@@ -89,7 +89,6 @@ Choose the downloaded archive file <i>fsa-tutorial.zip</i> under the option <i>S
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://3.bp.blogspot.com/-EosCa17ubBk/WOvKhJMYS8I/AAAAAAAACH8/WGfM2AXvxr4Ed5xD6FUP5H2z5f3iIbd0gCLcB/s1600/C1_1.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="395" src="https://3.bp.blogspot.com/-EosCa17ubBk/WOvKhJMYS8I/AAAAAAAACH8/WGfM2AXvxr4Ed5xD6FUP5H2z5f3iIbd0gCLcB/s400/C1_1.PNG" width="400" /></a>
 </div>
-<br/>
 </p>
 
 <h3>Abstract Syntax</h3>
@@ -207,7 +206,6 @@ This xMOF model provides configuration classes for all classes of the FSM Ecore 
 <img border="0" height="216" src="https://2.bp.blogspot.com/--pin4uGpYqk/WO0XNw-Z7_I/AAAAAAAAJp0/AhhbOieihQkG3xL1l81L0dGZRDKDJHkwgCLcB/s640/xMOF-Model-initial.PNG" width="448" />
 </a>
 </div>
-<br/>
 </p>
 
 <h2>4. Define the Execution Semantics of FSM with xMOF</h2>
@@ -257,7 +255,6 @@ Note that the property <i>unique</i> of the attributes <i>producedSequence</i> a
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://1.bp.blogspot.com/-OZAcapAQWlE/WOvo6pelttI/AAAAAAAACI0/RTmIDRWjPWshB3nqf9k7-rJxyGVnMVXLwCLcB/s1600/C3_1.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="250" src="https://1.bp.blogspot.com/-OZAcapAQWlE/WOvo6pelttI/AAAAAAAACI0/RTmIDRWjPWshB3nqf9k7-rJxyGVnMVXLwCLcB/s400/C3_1.PNG" width="400" /></a>
 </div>
-<br/>
 </p>
 
 <h3>4.2. Define Input Parameters</h3>
@@ -274,7 +271,6 @@ Note that the property <i>unique</i> of this attribute has to be set to <i>false
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://4.bp.blogspot.com/-VZGLsIIR-d4/WOvo6n7DOXI/AAAAAAAACI4/CKuYwEmXLpcDiMTdyZtsuuvrr1K-uX6VwCLcB/s1600/C3_2.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="297" src="https://4.bp.blogspot.com/-VZGLsIIR-d4/WOvo6n7DOXI/AAAAAAAACI4/CKuYwEmXLpcDiMTdyZtsuuvrr1K-uX6VwCLcB/s400/C3_2.PNG" width="400" /></a>
 </div>
-<br/>
 </p>
 
 <h4>Input Parameters</h4>
@@ -293,7 +289,6 @@ Change the name of the input parameter to <i>input</i> and set its type to <i>In
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://3.bp.blogspot.com/-BWsoYM-9nio/WO013wA0YrI/AAAAAAAAJqM/d_XnIEy7v5QxFngdBRYUTmJAgskHOf_HgCLcB/s1600/xMOF-Model-input.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="264" src="https://3.bp.blogspot.com/-BWsoYM-9nio/WO013wA0YrI/AAAAAAAAJqM/d_XnIEy7v5QxFngdBRYUTmJAgskHOf_HgCLcB/s400/xMOF-Model-input.PNG" width="400" /></a>
 </div>
-<br/>
 </p>
 
 <h3>4.3. Define Behavior</h3>
@@ -322,7 +317,6 @@ Set the name accordingly and add appropriate parameters.
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://1.bp.blogspot.com/-FWcg-Tp5L_A/WOvo65D9mdI/AAAAAAAACJA/Visbw7gxEVU755kM6Ali5hDLWOjDcf1WQCLcB/s1600/C3_4.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="291" src="https://1.bp.blogspot.com/-FWcg-Tp5L_A/WOvo65D9mdI/AAAAAAAACJA/Visbw7gxEVU755kM6Ali5hDLWOjDcf1WQCLcB/s400/C3_4.PNG" width="400" /></a>
 </div>
-<br/>
 </p>
 
 <h4>Create Activities</h4>
@@ -338,7 +332,6 @@ For instance, by double-clicking on the <i>main</i> operation, an activity named
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://3.bp.blogspot.com/-x1PjbvPYnHY/WOvo7TThKLI/AAAAAAAACJM/DKnSs9eqkEgBabVmEV0DoRVMErVD3VzvACEw/s1600/C3_6.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="347" src="https://3.bp.blogspot.com/-x1PjbvPYnHY/WOvo7TThKLI/AAAAAAAACJM/DKnSs9eqkEgBabVmEV0DoRVMErVD3VzvACEw/s400/C3_6.PNG" width="400" /></a>
 </div>
-<br/>
 </p>
 
 <h4>Define Behavior of Activities</h4>
@@ -437,7 +430,6 @@ The final <i>main</i> activity looks as follows:
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://2.bp.blogspot.com/-5hXw9mlsnPU/WOvuuUEwEBI/AAAAAAAACJ8/-ZB0RNLtbIU_Lnj68fQA0fXRILgWfHtrwCLcB/s1600/main.png" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="162" src="https://2.bp.blogspot.com/-5hXw9mlsnPU/WOvuuUEwEBI/AAAAAAAACJ8/-ZB0RNLtbIU_Lnj68fQA0fXRILgWfHtrwCLcB/s400/main.png" width="400" /></a>
 </div>
-<br/>
 </p>
 
 <h4><i>run</i> Activity</h4>
@@ -488,7 +480,6 @@ It has to set the target state of the transition as the new current state of the
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://4.bp.blogspot.com/-AParB9PztMs/WOvuuQk2FaI/AAAAAAAACJ4/XnxoAkWIJXgX-oeWXPaZsECZVqnJa_wNQCLcB/s1600/fire.png" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="252" src="https://4.bp.blogspot.com/-AParB9PztMs/WOvuuQk2FaI/AAAAAAAACJ4/XnxoAkWIJXgX-oeWXPaZsECZVqnJa_wNQCLcB/s400/fire.png" width="400" /></a>
 </div>
-<br/>
 </p>
 
 <!--
@@ -562,7 +553,6 @@ This adds a dedicated layer called <i>Animation</i> to the diagram and initializ
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://3.bp.blogspot.com/-3nUL-sZN1s0/WOvzZS-6KaI/AAAAAAAACKc/x5hPn4sC4ec5F4Fot8LlKWnXznimwqaWwCLcB/s1600/Animator_AddLayer.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="173" src="https://3.bp.blogspot.com/-3nUL-sZN1s0/WOvzZS-6KaI/AAAAAAAACKc/x5hPn4sC4ec5F4Fot8LlKWnXznimwqaWwCLcB/s400/Animator_AddLayer.PNG" width="400" /></a>
 </div>
-<br/>
 </p>
 
 <h3>Extend Animation Service Class</h3>
@@ -614,7 +604,6 @@ Then right-click on the the style customization and select <i>New Customization<
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://2.bp.blogspot.com/-2eLGoZLF6Do/WOv1GBD967I/AAAAAAAACKs/arsvYwelXg4s5gnqF24X6SWv365sdy7SgCLcB/s1600/StyleCustomization.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="290" src="https://2.bp.blogspot.com/-2eLGoZLF6Do/WOv1GBD967I/AAAAAAAACKs/arsvYwelXg4s5gnqF24X6SWv365sdy7SgCLcB/s400/StyleCustomization.PNG" width="400" /></a>
 </div>
-<br/>
 </p>
 
 <h3>Extend Animation Layer to Display Information on the Accepted and Produced String Sequences</h3>
@@ -704,7 +693,6 @@ Set the following properties of the created <i>Basic Shape</i> styles:
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://2.bp.blogspot.com/-O9NfmR1CLPE/WOv2Zlhb7AI/AAAAAAAACK4/L6OL-5NJ8Mco0SZNC90y6y4uTwI5EXb7QCLcB/s1600/lable.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="175" src="https://2.bp.blogspot.com/-O9NfmR1CLPE/WOv2Zlhb7AI/AAAAAAAACK4/L6OL-5NJ8Mco0SZNC90y6y4uTwI5EXb7QCLcB/s400/lable.PNG" width="400" /></a>
 </div>
-<br/>
 </p>
 
 <h2>8. Launch the Modeling Workbench</h2>
@@ -753,7 +741,6 @@ Open it by double-clicking.
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://3.bp.blogspot.com/-vM84S7T1_1E/WOv42GsUu8I/AAAAAAAACLQ/u9m_q-6RmUQzgF3c-NURhz-aYU4sLXrZACLcB/s1600/DisplayExample.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="208" src="https://3.bp.blogspot.com/-vM84S7T1_1E/WOv42GsUu8I/AAAAAAAACLQ/u9m_q-6RmUQzgF3c-NURhz-aYU4sLXrZACLcB/s400/DisplayExample.PNG" width="400" /></a>
 </div>
-<br/>
 </p>
 
 <h2>9. Execute an FSM Model</h2>
@@ -806,7 +793,7 @@ Use the control <i>Step Into</i> from the menu bar to execute the Hello World mo
 The model will be animated showing the currently active state, the processed input Strings and the produced output Strings.
 The <i>Debug</i> view shows the next execution step to be performed and the <i>Variables</i> view shows the current values of the different model elements.
 <br />
-Below you can see the animation of the model after stepping six times. 
+Below you can see the animation of the model after firing the transition processing the input <i>'E'</i>. 
 </p>
 
 <p>
