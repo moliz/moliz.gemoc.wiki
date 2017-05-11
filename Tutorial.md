@@ -771,7 +771,7 @@ To execute the Hello World finite state machine, expand the <i>Debug</i> control
 Double-click on <i>xMOF Executable Model</i>.
 Change the  name of the new configuration to <i>HelloWorld</i>.
 Select <i>HelloWorld.fsm</i> as the model to execute and <i>HelloWorld.parameters1.xmi</i> as the initialization model.
-Select the melange language <i>org.modelexecution.xmof.examples.fsm.Fsm</i> and the animator <i>HelloWorld.aird</i>.
+Select the melange language <i>Fsm</i> and the animator <i>HelloWorld.aird</i>.
 Make sure to check the box <i>Break at start</i>.
 Finally, click on <i>Debug</i>.
 </p>
