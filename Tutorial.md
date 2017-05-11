@@ -200,7 +200,7 @@ To achieve the desired execution behavior we need a way to define the currently 
 In addition, we also need to store information about the accepted input sequence of Strings. 
 This is referred to as the <i>runtime state</i> of a finite state machine.
 <br />
-To define the runtime state of an FSM model, we therefore extend the configuration class <i>FSMLConfiguration</i> with a reference <i>currentState</i> to the <i>State</i> class, and the multi-valued String attributes <i>producedSequence</i> and <i>acceptedSequence</i>.
+To define the runtime state of an FSM model, we therefore extend the configuration class <i>FSMConfiguration</i> with a reference <i>currentState</i> to the <i>State</i> class, and the multi-valued String attributes <i>producedSequence</i> and <i>acceptedSequence</i>.
 Note that the property <i>unique</i> of the attributes <i>producedSequence</i> and <i>acceptedSequence</i> has to be set to <i>false</i> to allow duplicate elements in the sequences.
 <br />
 <br />
