@@ -573,27 +573,29 @@ For this, we extend the class <i>FsmdiagramAnimationServices</i> with two simple
 <p>
 Code:
 </p>
-```java
-	public String getAcceptedString(EObject object){
-		String result="";
-		if (object instanceof FSMConfiguration){
-			for (String s : ((FSMConfiguration) object).getAcceptedSequence()) {
-				result = s + result;
-			}
-		}
-		return result;
-	}
-	
 
-	public String getProducedString(EObject object){
-		String result="";
-		if (object instanceof FSMConfiguration){
-			for (String s : ((FSMConfiguration) object).getProducedSequence()) {
-				result = s + result;
-			}
-		}
-		return result;
-	}
+```java
+public String getAcceptedString(EObject object){
+    String result="";
+    if (object instanceof FSMConfiguration){
+        for (String s : ((FSMConfiguration) object).getAcceptedSequence()) {
+            result = s + result;
+        }
+    }
+    return result;
+}	
+```
+
+```
+public String getProducedString(EObject object){
+    String result="";
+        if (object instanceof FSMConfiguration){
+            for (String s : ((FSMConfiguration) object).getProducedSequence()) {
+                result = s + result;
+            }
+        }
+    return result;
+}
 ```
 
 <p>
