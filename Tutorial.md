@@ -563,6 +563,7 @@ In addition, the order needs to be reversed as the elements are added in last-in
 For this, we extend the class <i>FsmdiagramAnimationServices</i> with two simple service methods as shown below:
 </p>
 
+<!--
 <p>
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://3.bp.blogspot.com/-hFX-qXZLMj8/WO1NoDL7luI/AAAAAAAAJqc/I73jUm41brAcmnlaH0fudA74ddDChWMEACLcB/s1600/ServiceExtension.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="375" src="https://3.bp.blogspot.com/-hFX-qXZLMj8/WO1NoDL7luI/AAAAAAAAJqc/I73jUm41brAcmnlaH0fudA74ddDChWMEACLcB/s400/ServiceExtension.PNG" width="400" /></a>
@@ -573,6 +574,7 @@ For this, we extend the class <i>FsmdiagramAnimationServices</i> with two simple
 <p>
 Code:
 </p>
+-->
 
 ```java
 public String getAcceptedString(EObject object){
