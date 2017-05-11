@@ -458,26 +458,30 @@ Note that after adding the methods you may get some import errors which can be e
 <br />
 <h3>
 Extend Animation Layer to Highlight the Current State</h3>
+<p>
 To display the currently active state in red color, we can use a style customization. 
 In the Sirius specification editor navigate to the <i>Animation</i> layer. 
 Then right-click on <i>Style customizations</i> and select <i>New Customization</i> &gt; <i>Style Customization</i>. 
 As predicate expression for this customization define <i>[self.containingFSM.oclAsType(fsmConfiguration::FSMConfiguration).currentState=self/]</i>.
-Then right-click on the the style customization and select <i>New Customization</i> &gt; <i>Property Customization (by selection)</i> and set the
-property values as follows:
+</p>
 
+<p>
+Then right-click on the the style customization and select <i>New Customization</i> &gt; <i>Property Customization (by selection)</i> and set the property values as follows:
+</p>
+
+<p>
 <ul>
-<li>Applied On: </li>
+<li>Applied On: 
    <ul>
    <li><i>fsm &gt; fsm &gt; FSMDiagram &gt; Default &gt; FSM &gt; State &gt; Conditional Style [self.containingFSM.initialState=self/] &gt; Ellipse blue<i></li>
    <li><i>fsm &gt; fsm &gt; FSMDiagram &gt; Default &gt; FSM &gt; State &gt; Ellipse gray</i></li>
    </ul>
+</li>
 <li>Property Name: <i>color</i></li>
 <li>Value Selection: <i>red</i></li>
-
 </ul> 
+</p>
 
-<br />
-<br />
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://2.bp.blogspot.com/-2eLGoZLF6Do/WOv1GBD967I/AAAAAAAACKs/arsvYwelXg4s5gnqF24X6SWv365sdy7SgCLcB/s1600/StyleCustomization.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="290" src="https://2.bp.blogspot.com/-2eLGoZLF6Do/WOv1GBD967I/AAAAAAAACKs/arsvYwelXg4s5gnqF24X6SWv365sdy7SgCLcB/s400/StyleCustomization.PNG" width="400" /></a></div>
 <br />
