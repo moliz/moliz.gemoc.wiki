@@ -573,8 +573,7 @@ For this, we extend the class <i>FsmdiagramAnimationServices</i> with two simple
 <p>
 Code:
 </p>
-
-`
+```java
 	public String getAcceptedString(EObject object){
 		String result="";
 		if (object instanceof FSMConfiguration){
@@ -595,7 +594,7 @@ Code:
 		}
 		return result;
 	}
-`
+```
 
 <p>
 Note that after adding the methods you may get some import errors which can be easily resolved with the Eclipse Quickfix feature.
