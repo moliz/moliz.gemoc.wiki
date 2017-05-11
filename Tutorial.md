@@ -637,13 +637,3 @@ All projects implementing the FSM language will be imported in your language wor
 <br />
 In the same way you can also import the sample model project in the modeling workbench.
 Open the <i>File</i> menu, select <i>New</i> &gt; <i>Other...</i> &gt; <i>Examples</i> / <i>xMOF Modeling Examples</i> / <i>Model Example for xMOF FSM Language</i>, and hit <i>Finish</i>.
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
