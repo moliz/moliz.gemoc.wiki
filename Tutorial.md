@@ -793,7 +793,7 @@ Use the control <i>Step Into</i> from the menu bar to execute the Hello World mo
 The model will be animated showing the currently active state, the processed input Strings and the produced output Strings.
 The <i>Debug</i> view shows the next execution step to be performed and the <i>Variables</i> view shows the current values of the different model elements.
 <br />
-Below you can see the animation of the model after firing the transition processing the input <i>'E'</i>. 
+Below you can see the animation of the model after processing the input <i>'E'</i>. 
 </p>
 
 <p>
