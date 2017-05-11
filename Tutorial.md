@@ -576,7 +576,7 @@ Code:
 
 ```java
 public String getAcceptedString(EObject object){
-    String result="";
+    String result = "";
     if (object instanceof FSMConfiguration){
         for (String s : ((FSMConfiguration) object).getAcceptedSequence()) {
             result = s + result;
@@ -584,11 +584,9 @@ public String getAcceptedString(EObject object){
     }
     return result;
 }	
-```
 
-```
 public String getProducedString(EObject object){
-    String result="";
+    String result = "";
         if (object instanceof FSMConfiguration){
             for (String s : ((FSMConfiguration) object).getProducedSequence()) {
                 result = s + result;
