@@ -507,13 +507,18 @@ Set the following properties:
 <li>Label Expression: <i>[self.name+ 'execution status:'/]</i></li>
 </ul>
 
+<p>
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://2.bp.blogspot.com/-KIdVgJYvsa8/WOv2AOvAIcI/AAAAAAAACK0/h2F1PnPxOPM28hLwt52ZH09dYCTP02aUwCLcB/s1600/executionInfo.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="286" src="https://2.bp.blogspot.com/-KIdVgJYvsa8/WOv2AOvAIcI/AAAAAAAACK0/h2F1PnPxOPM28hLwt52ZH09dYCTP02aUwCLcB/s400/executionInfo.PNG" width="400" /></a></div>
+</p>
 
+<p>
 Now we add two sub nodes to the <i>ExecutionInfo</i> container element for displaying the accepted and produced Strings.
 For creating each one, right-click on the <i>ExecutionInfo</i> element and select <i>New Diagram Element</i> &gt; <i>Sub Node</i>.
-
 Set the following properties:
+</p>
+
+<p>
 <ul>
 <li>Sub node for accepted String:
   <ul>
@@ -530,10 +535,14 @@ Set the following properties:
   </ul>
 </li>
 </ul>
+</p>
 
+<p>
 Add to both sub node a <i>Basic Shape</i> style by right-clicking on them and selecting <i>New Style</i> &gt; <i>Basic Shape</i>.
 Set the following properties of the created <i>Basic Shape</i> styles:
+</p>
 
+<p>
 <ul>
 <li>Basic shape style of sub node for accepted String:
   <ul>
@@ -548,13 +557,13 @@ Set the following properties of the created <i>Basic Shape</i> styles:
   </ul>
 </li>
 </ul>
+</p>
 
+<p>
 <div class="separator" style="clear: both; text-align: center;">
 <a href="https://2.bp.blogspot.com/-O9NfmR1CLPE/WOv2Zlhb7AI/AAAAAAAACK4/L6OL-5NJ8Mco0SZNC90y6y4uTwI5EXb7QCLcB/s1600/lable.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="175" src="https://2.bp.blogspot.com/-O9NfmR1CLPE/WOv2Zlhb7AI/AAAAAAAACK4/L6OL-5NJ8Mco0SZNC90y6y4uTwI5EXb7QCLcB/s400/lable.PNG" width="400" /></a></div>
-<br />
+</p>
 
-
-<br />
 <h2>
 8. Launch the Modeling Workbench</h2>
 Now we have completely implemented the executable FSM language (and a corresponding animator if you have followed Step 7), and are ready to execute and debug FSM models.
