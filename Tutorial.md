@@ -50,6 +50,7 @@ To install it, open the menu <i>Help</i> and select <i>Install Additional GEMOC 
 <img border="0" height="320" src="https://1.bp.blogspot.com/-_Y_LtjMz1Rs/WOz9iLkTRqI/AAAAAAAAJpA/qvsJHGM_zSUuEzs6eh5gJfUqRuWMt88jQCLcB/s320/GEMOC-Components-Discovery.png" width="291" />
 </a>
 </div>
+<br/>
 </p>
 
 <p>
@@ -86,7 +87,9 @@ Choose the downloaded archive file <i>fsa-tutorial.zip</i> under the option <i>S
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://3.bp.blogspot.com/-EosCa17ubBk/WOvKhJMYS8I/AAAAAAAACH8/WGfM2AXvxr4Ed5xD6FUP5H2z5f3iIbd0gCLcB/s1600/C1_1.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="395" src="https://3.bp.blogspot.com/-EosCa17ubBk/WOvKhJMYS8I/AAAAAAAACH8/WGfM2AXvxr4Ed5xD6FUP5H2z5f3iIbd0gCLcB/s400/C1_1.PNG" width="400" /></a></div>
+<a href="https://3.bp.blogspot.com/-EosCa17ubBk/WOvKhJMYS8I/AAAAAAAACH8/WGfM2AXvxr4Ed5xD6FUP5H2z5f3iIbd0gCLcB/s1600/C1_1.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="395" src="https://3.bp.blogspot.com/-EosCa17ubBk/WOvKhJMYS8I/AAAAAAAACH8/WGfM2AXvxr4Ed5xD6FUP5H2z5f3iIbd0gCLcB/s400/C1_1.PNG" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <h3>Abstract Syntax</h3>
@@ -98,7 +101,9 @@ The abstract syntax of the FSM language is defined by the Ecore model <i>fsm.eco
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://1.bp.blogspot.com/-2cIUtMAtcMk/WO0K25SnCCI/AAAAAAAAJpY/Q2-EEc8HLh4EGZaqWemY9STTFJ3o8LmogCPcB/s1600/FSM-metamodel.png" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="177" src="https://1.bp.blogspot.com/-2cIUtMAtcMk/WO0K25SnCCI/AAAAAAAAJpY/Q2-EEc8HLh4EGZaqWemY9STTFJ3o8LmogCPcB/s640/FSM-metamodel.png" width="448" /></a></div>
+<a href="https://1.bp.blogspot.com/-2cIUtMAtcMk/WO0K25SnCCI/AAAAAAAAJpY/Q2-EEc8HLh4EGZaqWemY9STTFJ3o8LmogCPcB/s1600/FSM-metamodel.png" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="177" src="https://1.bp.blogspot.com/-2cIUtMAtcMk/WO0K25SnCCI/AAAAAAAAJpY/Q2-EEc8HLh4EGZaqWemY9STTFJ3o8LmogCPcB/s640/FSM-metamodel.png" width="448" /></a>
+</div>
+<br/>
 </p>
 
 <p>
@@ -118,7 +123,9 @@ It depicts states as circles and transitions as edges with their <i>input</i> / 
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://4.bp.blogspot.com/-di6dEIOhooE/WOvKhLeNBjI/AAAAAAAACH4/mFLVSTj3vdwSWEpdals_NOO8SHcdZLJ6ACEw/s1600/C1_3.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="224" src="https://4.bp.blogspot.com/-di6dEIOhooE/WOvKhLeNBjI/AAAAAAAACH4/mFLVSTj3vdwSWEpdals_NOO8SHcdZLJ6ACEw/s320/C1_3.PNG" width="148" /></a></div>
+<a href="https://4.bp.blogspot.com/-di6dEIOhooE/WOvKhLeNBjI/AAAAAAAACH4/mFLVSTj3vdwSWEpdals_NOO8SHcdZLJ6ACEw/s1600/C1_3.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="224" src="https://4.bp.blogspot.com/-di6dEIOhooE/WOvKhLeNBjI/AAAAAAAACH4/mFLVSTj3vdwSWEpdals_NOO8SHcdZLJ6ACEw/s320/C1_3.PNG" width="148" /></a>
+</div>
+<br/>
 </p>
 
 <p>
@@ -142,6 +149,7 @@ Select in the category <i>xMOF</i> the entry <i>xMOF Project</i>.
 <img border="0" height="321" src="https://1.bp.blogspot.com/-bMa6u64gmF0/WO0QzgBfl6I/AAAAAAAAJpk/-o4yUBP7P-oniaYcXQwIe_Nj1M1iQ4BlACLcB/s640/New-xMOF-Project.png" width="448" />
 </a>
 </div>
+<br/>
 </p>
 
 <p>
@@ -166,14 +174,12 @@ Confirm the input by hitting the <i>Next</i> button.
 <img border="0" height="377" src="https://2.bp.blogspot.com/-AzO9xUx_0zU/WOvM5xFe85I/AAAAAAAACIc/0H6gCMpeSz86sl5ZxOUCOYJIS9jiUv0twCEw/s400/C2_2.PNG" width="400" />
 </a>
 </div>
+<br/>
 </p>
 
 <p>
 On the next page <i>Ecore Metamodel File</i>, you have to select the Ecore model defining the abstract syntax of your language.
 For this, click on <i>Browse Workspace</i>, unfold the project <i>org.modelexecution.xmof.examples.fsm</i> and its contained folder <i>model</i>, select the file <i>fsm.ecore</i> and hit <i>OK</i>.
-</p>
-
-<p>
 The content of the Ecore model will then be displayed in the wizard page.
 </p>
 
@@ -185,7 +191,9 @@ Select the class <i>FSM</i> as main class and hit <i>Finish</i>.
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://2.bp.blogspot.com/-ZHHp2cy0gxA/WOvM6Nb_knI/AAAAAAAACIc/RsEAIioQBTITbMjAwbifeu2NEcFY06HCQCEw/s1600/C2_4.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="377" src="https://2.bp.blogspot.com/-ZHHp2cy0gxA/WOvM6Nb_knI/AAAAAAAACIc/RsEAIioQBTITbMjAwbifeu2NEcFY06HCQCEw/s400/C2_4.PNG" width="400" /></a></div>
+<a href="https://2.bp.blogspot.com/-ZHHp2cy0gxA/WOvM6Nb_knI/AAAAAAAACIc/RsEAIioQBTITbMjAwbifeu2NEcFY06HCQCEw/s1600/C2_4.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="377" src="https://2.bp.blogspot.com/-ZHHp2cy0gxA/WOvM6Nb_knI/AAAAAAAACIc/RsEAIioQBTITbMjAwbifeu2NEcFY06HCQCEw/s400/C2_4.PNG" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <p>
@@ -199,6 +207,7 @@ This xMOF model provides configuration classes for all classes of the FSM Ecore 
 <img border="0" height="216" src="https://2.bp.blogspot.com/--pin4uGpYqk/WO0XNw-Z7_I/AAAAAAAAJp0/AhhbOieihQkG3xL1l81L0dGZRDKDJHkwgCLcB/s640/xMOF-Model-initial.PNG" width="448" />
 </a>
 </div>
+<br/>
 </p>
 
 <h2>4. Define the Execution Semantics of FSM with xMOF</h2>
@@ -246,7 +255,9 @@ Note that the property <i>unique</i> of the attributes <i>producedSequence</i> a
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://1.bp.blogspot.com/-OZAcapAQWlE/WOvo6pelttI/AAAAAAAACI0/RTmIDRWjPWshB3nqf9k7-rJxyGVnMVXLwCLcB/s1600/C3_1.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="250" src="https://1.bp.blogspot.com/-OZAcapAQWlE/WOvo6pelttI/AAAAAAAACI0/RTmIDRWjPWshB3nqf9k7-rJxyGVnMVXLwCLcB/s400/C3_1.PNG" width="400" /></a></div>
+<a href="https://1.bp.blogspot.com/-OZAcapAQWlE/WOvo6pelttI/AAAAAAAACI0/RTmIDRWjPWshB3nqf9k7-rJxyGVnMVXLwCLcB/s1600/C3_1.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="250" src="https://1.bp.blogspot.com/-OZAcapAQWlE/WOvo6pelttI/AAAAAAAACI0/RTmIDRWjPWshB3nqf9k7-rJxyGVnMVXLwCLcB/s400/C3_1.PNG" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <h3>4.2. Define Input Parameters</h3>
@@ -261,7 +272,9 @@ Note that the property <i>unique</i> of this attribute has to be set to <i>false
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://4.bp.blogspot.com/-VZGLsIIR-d4/WOvo6n7DOXI/AAAAAAAACI4/CKuYwEmXLpcDiMTdyZtsuuvrr1K-uX6VwCLcB/s1600/C3_2.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="297" src="https://4.bp.blogspot.com/-VZGLsIIR-d4/WOvo6n7DOXI/AAAAAAAACI4/CKuYwEmXLpcDiMTdyZtsuuvrr1K-uX6VwCLcB/s400/C3_2.PNG" width="400" /></a></div>
+<a href="https://4.bp.blogspot.com/-VZGLsIIR-d4/WOvo6n7DOXI/AAAAAAAACI4/CKuYwEmXLpcDiMTdyZtsuuvrr1K-uX6VwCLcB/s1600/C3_2.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="297" src="https://4.bp.blogspot.com/-VZGLsIIR-d4/WOvo6n7DOXI/AAAAAAAACI4/CKuYwEmXLpcDiMTdyZtsuuvrr1K-uX6VwCLcB/s400/C3_2.PNG" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <h4>Input Parameters</h4>
@@ -278,7 +291,9 @@ Change the name of the input parameter to <i>input</i> and set its type to <i>In
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://3.bp.blogspot.com/-BWsoYM-9nio/WO013wA0YrI/AAAAAAAAJqM/d_XnIEy7v5QxFngdBRYUTmJAgskHOf_HgCLcB/s1600/xMOF-Model-input.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="264" src="https://3.bp.blogspot.com/-BWsoYM-9nio/WO013wA0YrI/AAAAAAAAJqM/d_XnIEy7v5QxFngdBRYUTmJAgskHOf_HgCLcB/s400/xMOF-Model-input.PNG" width="400" /></a></div>
+<a href="https://3.bp.blogspot.com/-BWsoYM-9nio/WO013wA0YrI/AAAAAAAAJqM/d_XnIEy7v5QxFngdBRYUTmJAgskHOf_HgCLcB/s1600/xMOF-Model-input.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="264" src="https://3.bp.blogspot.com/-BWsoYM-9nio/WO013wA0YrI/AAAAAAAAJqM/d_XnIEy7v5QxFngdBRYUTmJAgskHOf_HgCLcB/s400/xMOF-Model-input.PNG" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <h3>4.3. Define Behavior</h3>
@@ -305,7 +320,9 @@ Set the name accordingly and add appropriate parameters.
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://1.bp.blogspot.com/-FWcg-Tp5L_A/WOvo65D9mdI/AAAAAAAACJA/Visbw7gxEVU755kM6Ali5hDLWOjDcf1WQCLcB/s1600/C3_4.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="291" src="https://1.bp.blogspot.com/-FWcg-Tp5L_A/WOvo65D9mdI/AAAAAAAACJA/Visbw7gxEVU755kM6Ali5hDLWOjDcf1WQCLcB/s400/C3_4.PNG" width="400" /></a></div>
+<a href="https://1.bp.blogspot.com/-FWcg-Tp5L_A/WOvo65D9mdI/AAAAAAAACJA/Visbw7gxEVU755kM6Ali5hDLWOjDcf1WQCLcB/s1600/C3_4.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="291" src="https://1.bp.blogspot.com/-FWcg-Tp5L_A/WOvo65D9mdI/AAAAAAAACJA/Visbw7gxEVU755kM6Ali5hDLWOjDcf1WQCLcB/s400/C3_4.PNG" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <h4>Create Activities</h4>
@@ -319,7 +336,9 @@ For instance, by double-clicking on the <i>main</i> operation, an activity named
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://3.bp.blogspot.com/-x1PjbvPYnHY/WOvo7TThKLI/AAAAAAAACJM/DKnSs9eqkEgBabVmEV0DoRVMErVD3VzvACEw/s1600/C3_6.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="347" src="https://3.bp.blogspot.com/-x1PjbvPYnHY/WOvo7TThKLI/AAAAAAAACJM/DKnSs9eqkEgBabVmEV0DoRVMErVD3VzvACEw/s400/C3_6.PNG" width="400" /></a></div>
+<a href="https://3.bp.blogspot.com/-x1PjbvPYnHY/WOvo7TThKLI/AAAAAAAACJM/DKnSs9eqkEgBabVmEV0DoRVMErVD3VzvACEw/s1600/C3_6.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="347" src="https://3.bp.blogspot.com/-x1PjbvPYnHY/WOvo7TThKLI/AAAAAAAACJM/DKnSs9eqkEgBabVmEV0DoRVMErVD3VzvACEw/s400/C3_6.PNG" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <h4>Define Behavior of Activities</h4>
@@ -332,7 +351,9 @@ We will start with the <i>main</i> operation.
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://1.bp.blogspot.com/-5D1WIfFuNbA/WOvs5x35dbI/AAAAAAAACJc/ptAlCpTr2zsC12IEQHYt0LTm4Q6FKNrqgCLcB/s1600/C3_AM_1.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="215" src="https://1.bp.blogspot.com/-5D1WIfFuNbA/WOvs5x35dbI/AAAAAAAACJc/ptAlCpTr2zsC12IEQHYt0LTm4Q6FKNrqgCLcB/s400/C3_AM_1.PNG" width="400" /></a></div>
+<a href="https://1.bp.blogspot.com/-5D1WIfFuNbA/WOvs5x35dbI/AAAAAAAACJc/ptAlCpTr2zsC12IEQHYt0LTm4Q6FKNrqgCLcB/s1600/C3_AM_1.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="215" src="https://1.bp.blogspot.com/-5D1WIfFuNbA/WOvs5x35dbI/AAAAAAAACJc/ptAlCpTr2zsC12IEQHYt0LTm4Q6FKNrqgCLcB/s400/C3_AM_1.PNG" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <p>
@@ -363,7 +384,9 @@ In the appearing dialog, enter the name <i>read fsm</i> and click <i>OK</i>.
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://1.bp.blogspot.com/-K13dXv12IFY/WOvs6G92rZI/AAAAAAAACJg/ZVPyAS3rzPUNLtM-psUxSsVq3qalcU9oACLcB/s1600/C3_AM_2.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="215" src="https://1.bp.blogspot.com/-K13dXv12IFY/WOvs6G92rZI/AAAAAAAACJg/ZVPyAS3rzPUNLtM-psUxSsVq3qalcU9oACLcB/s400/C3_AM_2.PNG" width="400" /></a></div>
+<a href="https://1.bp.blogspot.com/-K13dXv12IFY/WOvs6G92rZI/AAAAAAAACJg/ZVPyAS3rzPUNLtM-psUxSsVq3qalcU9oACLcB/s1600/C3_AM_2.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="215" src="https://1.bp.blogspot.com/-K13dXv12IFY/WOvs6G92rZI/AAAAAAAACJg/ZVPyAS3rzPUNLtM-psUxSsVq3qalcU9oACLcB/s400/C3_AM_2.PNG" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <p>
@@ -377,7 +400,9 @@ Use the properties view to set the properties <i>Structural feature</i> and <i>O
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://3.bp.blogspot.com/-o-ja1jKJAKo/WOvs54dES9I/AAAAAAAACJY/TqFODdRYSY4x-7V4OQJMy255k41hjh5RACLcB/s1600/C3_AM4.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="250" src="https://3.bp.blogspot.com/-o-ja1jKJAKo/WOvs54dES9I/AAAAAAAACJY/TqFODdRYSY4x-7V4OQJMy255k41hjh5RACLcB/s400/C3_AM4.PNG" width="400" /></a></div>
+<a href="https://3.bp.blogspot.com/-o-ja1jKJAKo/WOvs54dES9I/AAAAAAAACJY/TqFODdRYSY4x-7V4OQJMy255k41hjh5RACLcB/s1600/C3_AM4.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="250" src="https://3.bp.blogspot.com/-o-ja1jKJAKo/WOvs54dES9I/AAAAAAAACJY/TqFODdRYSY4x-7V4OQJMy255k41hjh5RACLcB/s400/C3_AM4.PNG" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <p>
@@ -394,7 +419,9 @@ All of these flows are object flows.
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://4.bp.blogspot.com/-CeYVTbZ1Yqc/WOvuerpRXBI/AAAAAAAACJ0/zYG303At2P4FYCSRAKsZ6wfmPKyMJhsQgCLcB/s1600/C3_AM6.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="250" src="https://4.bp.blogspot.com/-CeYVTbZ1Yqc/WOvuerpRXBI/AAAAAAAACJ0/zYG303At2P4FYCSRAKsZ6wfmPKyMJhsQgCLcB/s400/C3_AM6.PNG" width="400" /></a></div>
+<a href="https://4.bp.blogspot.com/-CeYVTbZ1Yqc/WOvuerpRXBI/AAAAAAAACJ0/zYG303At2P4FYCSRAKsZ6wfmPKyMJhsQgCLcB/s1600/C3_AM6.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="250" src="https://4.bp.blogspot.com/-CeYVTbZ1Yqc/WOvuerpRXBI/AAAAAAAACJ0/zYG303At2P4FYCSRAKsZ6wfmPKyMJhsQgCLcB/s400/C3_AM6.PNG" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <p>
@@ -408,7 +435,9 @@ The final <i>main</i> activity looks as follows:
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://2.bp.blogspot.com/-5hXw9mlsnPU/WOvuuUEwEBI/AAAAAAAACJ8/-ZB0RNLtbIU_Lnj68fQA0fXRILgWfHtrwCLcB/s1600/main.png" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="162" src="https://2.bp.blogspot.com/-5hXw9mlsnPU/WOvuuUEwEBI/AAAAAAAACJ8/-ZB0RNLtbIU_Lnj68fQA0fXRILgWfHtrwCLcB/s400/main.png" width="400" /></a></div>
+<a href="https://2.bp.blogspot.com/-5hXw9mlsnPU/WOvuuUEwEBI/AAAAAAAACJ8/-ZB0RNLtbIU_Lnj68fQA0fXRILgWfHtrwCLcB/s1600/main.png" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="162" src="https://2.bp.blogspot.com/-5hXw9mlsnPU/WOvuuUEwEBI/AAAAAAAACJ8/-ZB0RNLtbIU_Lnj68fQA0fXRILgWfHtrwCLcB/s400/main.png" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <h4><i>run</i> Activity</h4>
@@ -421,7 +450,9 @@ The activity nodes contained by the expansion region are executed for each eleme
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://2.bp.blogspot.com/-F0TxqDUQuW0/WOvuurQBw4I/AAAAAAAACKE/vTcUFGLo7GAGmHcs9XmIsb_JuuttKYbhwCLcB/s1600/run.png" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="228" src="https://2.bp.blogspot.com/-F0TxqDUQuW0/WOvuurQBw4I/AAAAAAAACKE/vTcUFGLo7GAGmHcs9XmIsb_JuuttKYbhwCLcB/s400/run.png" width="400" /></a></div>
+<a href="https://2.bp.blogspot.com/-F0TxqDUQuW0/WOvuurQBw4I/AAAAAAAACKE/vTcUFGLo7GAGmHcs9XmIsb_JuuttKYbhwCLcB/s1600/run.png" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="228" src="https://2.bp.blogspot.com/-F0TxqDUQuW0/WOvuurQBw4I/AAAAAAAACKE/vTcUFGLo7GAGmHcs9XmIsb_JuuttKYbhwCLcB/s400/run.png" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <h4><i>process</i> Activity</h4>
@@ -433,7 +464,9 @@ If such a transition is found, this transition is fired by calling its <i>fire</
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://3.bp.blogspot.com/-Czf8_V1zjUA/WOvuudaT6iI/AAAAAAAACKA/helkkyGqmp0bKi2ijQ711V2vOMM5HwkQgCLcB/s1600/process.png" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="151" src="https://3.bp.blogspot.com/-Czf8_V1zjUA/WOvuudaT6iI/AAAAAAAACKA/helkkyGqmp0bKi2ijQ711V2vOMM5HwkQgCLcB/s400/process.png" width="400" /></a></div>
+<a href="https://3.bp.blogspot.com/-Czf8_V1zjUA/WOvuudaT6iI/AAAAAAAACKA/helkkyGqmp0bKi2ijQ711V2vOMM5HwkQgCLcB/s1600/process.png" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="151" src="https://3.bp.blogspot.com/-Czf8_V1zjUA/WOvuudaT6iI/AAAAAAAACKA/helkkyGqmp0bKi2ijQ711V2vOMM5HwkQgCLcB/s400/process.png" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <p>
@@ -453,7 +486,9 @@ It has to set the target state of the transition as the new current state of the
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://4.bp.blogspot.com/-AParB9PztMs/WOvuuQk2FaI/AAAAAAAACJ4/XnxoAkWIJXgX-oeWXPaZsECZVqnJa_wNQCLcB/s1600/fire.png" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="252" src="https://4.bp.blogspot.com/-AParB9PztMs/WOvuuQk2FaI/AAAAAAAACJ4/XnxoAkWIJXgX-oeWXPaZsECZVqnJa_wNQCLcB/s400/fire.png" width="400" /></a></div>
+<a href="https://4.bp.blogspot.com/-AParB9PztMs/WOvuuQk2FaI/AAAAAAAACJ4/XnxoAkWIJXgX-oeWXPaZsECZVqnJa_wNQCLcB/s1600/fire.png" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="252" src="https://4.bp.blogspot.com/-AParB9PztMs/WOvuuQk2FaI/AAAAAAAACJ4/XnxoAkWIJXgX-oeWXPaZsECZVqnJa_wNQCLcB/s400/fire.png" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <!--
@@ -525,7 +560,9 @@ This adds a dedicated layer called <i>Animation</i> to the diagram and initializ
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://3.bp.blogspot.com/-3nUL-sZN1s0/WOvzZS-6KaI/AAAAAAAACKc/x5hPn4sC4ec5F4Fot8LlKWnXznimwqaWwCLcB/s1600/Animator_AddLayer.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="173" src="https://3.bp.blogspot.com/-3nUL-sZN1s0/WOvzZS-6KaI/AAAAAAAACKc/x5hPn4sC4ec5F4Fot8LlKWnXznimwqaWwCLcB/s400/Animator_AddLayer.PNG" width="400" /></a></div>
+<a href="https://3.bp.blogspot.com/-3nUL-sZN1s0/WOvzZS-6KaI/AAAAAAAACKc/x5hPn4sC4ec5F4Fot8LlKWnXznimwqaWwCLcB/s1600/Animator_AddLayer.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="173" src="https://3.bp.blogspot.com/-3nUL-sZN1s0/WOvzZS-6KaI/AAAAAAAACKc/x5hPn4sC4ec5F4Fot8LlKWnXznimwqaWwCLcB/s400/Animator_AddLayer.PNG" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <h3>Extend Animation Service Class</h3>
@@ -538,7 +575,9 @@ For this, we extend the class <i>FsmdiagramAnimationServices</i> with two simple
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://3.bp.blogspot.com/-hFX-qXZLMj8/WO1NoDL7luI/AAAAAAAAJqc/I73jUm41brAcmnlaH0fudA74ddDChWMEACLcB/s1600/ServiceExtension.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="375" src="https://3.bp.blogspot.com/-hFX-qXZLMj8/WO1NoDL7luI/AAAAAAAAJqc/I73jUm41brAcmnlaH0fudA74ddDChWMEACLcB/s400/ServiceExtension.PNG" width="400" /></a></div>
+<a href="https://3.bp.blogspot.com/-hFX-qXZLMj8/WO1NoDL7luI/AAAAAAAAJqc/I73jUm41brAcmnlaH0fudA74ddDChWMEACLcB/s1600/ServiceExtension.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="375" src="https://3.bp.blogspot.com/-hFX-qXZLMj8/WO1NoDL7luI/AAAAAAAAJqc/I73jUm41brAcmnlaH0fudA74ddDChWMEACLcB/s400/ServiceExtension.PNG" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <p>
@@ -573,7 +612,9 @@ Then right-click on the the style customization and select <i>New Customization<
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://2.bp.blogspot.com/-2eLGoZLF6Do/WOv1GBD967I/AAAAAAAACKs/arsvYwelXg4s5gnqF24X6SWv365sdy7SgCLcB/s1600/StyleCustomization.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="290" src="https://2.bp.blogspot.com/-2eLGoZLF6Do/WOv1GBD967I/AAAAAAAACKs/arsvYwelXg4s5gnqF24X6SWv365sdy7SgCLcB/s400/StyleCustomization.PNG" width="400" /></a></div>
+<a href="https://2.bp.blogspot.com/-2eLGoZLF6Do/WOv1GBD967I/AAAAAAAACKs/arsvYwelXg4s5gnqF24X6SWv365sdy7SgCLcB/s1600/StyleCustomization.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="290" src="https://2.bp.blogspot.com/-2eLGoZLF6Do/WOv1GBD967I/AAAAAAAACKs/arsvYwelXg4s5gnqF24X6SWv365sdy7SgCLcB/s400/StyleCustomization.PNG" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <h3>Extend Animation Layer to Display Information on the Accepted and Produced String Sequences</h3>
@@ -595,7 +636,9 @@ Set the following properties for the new <i>Container</i> element:
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://2.bp.blogspot.com/-KIdVgJYvsa8/WOv2AOvAIcI/AAAAAAAACK0/h2F1PnPxOPM28hLwt52ZH09dYCTP02aUwCLcB/s1600/executionInfo.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="286" src="https://2.bp.blogspot.com/-KIdVgJYvsa8/WOv2AOvAIcI/AAAAAAAACK0/h2F1PnPxOPM28hLwt52ZH09dYCTP02aUwCLcB/s400/executionInfo.PNG" width="400" /></a></div>
+<a href="https://2.bp.blogspot.com/-KIdVgJYvsa8/WOv2AOvAIcI/AAAAAAAACK0/h2F1PnPxOPM28hLwt52ZH09dYCTP02aUwCLcB/s1600/executionInfo.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="286" src="https://2.bp.blogspot.com/-KIdVgJYvsa8/WOv2AOvAIcI/AAAAAAAACK0/h2F1PnPxOPM28hLwt52ZH09dYCTP02aUwCLcB/s400/executionInfo.PNG" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <p>
@@ -659,7 +702,9 @@ Set the following properties of the created <i>Basic Shape</i> styles:
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://2.bp.blogspot.com/-O9NfmR1CLPE/WOv2Zlhb7AI/AAAAAAAACK4/L6OL-5NJ8Mco0SZNC90y6y4uTwI5EXb7QCLcB/s1600/lable.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="175" src="https://2.bp.blogspot.com/-O9NfmR1CLPE/WOv2Zlhb7AI/AAAAAAAACK4/L6OL-5NJ8Mco0SZNC90y6y4uTwI5EXb7QCLcB/s400/lable.PNG" width="400" /></a></div>
+<a href="https://2.bp.blogspot.com/-O9NfmR1CLPE/WOv2Zlhb7AI/AAAAAAAACK4/L6OL-5NJ8Mco0SZNC90y6y4uTwI5EXb7QCLcB/s1600/lable.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="175" src="https://2.bp.blogspot.com/-O9NfmR1CLPE/WOv2Zlhb7AI/AAAAAAAACK4/L6OL-5NJ8Mco0SZNC90y6y4uTwI5EXb7QCLcB/s400/lable.PNG" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <h2>8. Launch the Modeling Workbench</h2>
@@ -672,7 +717,9 @@ Expand the <i>Run</i> control in the menu bar and select <i>Run Configurations..
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://4.bp.blogspot.com/-fgbyMsdJxHk/WOv3yoNRS-I/AAAAAAAACLE/noBLe7T2uUAcUCW02bYzxzGsorqTbJ5DACLcB/s1600/runconf.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="126" src="https://4.bp.blogspot.com/-fgbyMsdJxHk/WOv3yoNRS-I/AAAAAAAACLE/noBLe7T2uUAcUCW02bYzxzGsorqTbJ5DACLcB/s1600/runconf.PNG" width="200" /></a></div>
+<a href="https://4.bp.blogspot.com/-fgbyMsdJxHk/WOv3yoNRS-I/AAAAAAAACLE/noBLe7T2uUAcUCW02bYzxzGsorqTbJ5DACLcB/s1600/runconf.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="126" src="https://4.bp.blogspot.com/-fgbyMsdJxHk/WOv3yoNRS-I/AAAAAAAACLE/noBLe7T2uUAcUCW02bYzxzGsorqTbJ5DACLcB/s1600/runconf.PNG" width="200" /></a>
+</div>
+<br/>
 </p>
 
 <p>
@@ -681,7 +728,9 @@ Double-click on <i>Eclipse Application</i>, change the name to <i>FSM Modeling W
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://3.bp.blogspot.com/-uCthJeYa_es/WOv4B6OawxI/AAAAAAAACLI/5vx165-6Yvoi6h0sYemdu7J_4ljXi8eXwCLcB/s1600/Workbench_Det.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="238" src="https://3.bp.blogspot.com/-uCthJeYa_es/WOv4B6OawxI/AAAAAAAACLI/5vx165-6Yvoi6h0sYemdu7J_4ljXi8eXwCLcB/s400/Workbench_Det.PNG" width="400" /></a></div>
+<a href="https://3.bp.blogspot.com/-uCthJeYa_es/WOv4B6OawxI/AAAAAAAACLI/5vx165-6Yvoi6h0sYemdu7J_4ljXi8eXwCLcB/s1600/Workbench_Det.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="238" src="https://3.bp.blogspot.com/-uCthJeYa_es/WOv4B6OawxI/AAAAAAAACLI/5vx165-6Yvoi6h0sYemdu7J_4ljXi8eXwCLcB/s400/Workbench_Det.PNG" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <p>
@@ -702,7 +751,9 @@ Open it by double-clicking.
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://3.bp.blogspot.com/-vM84S7T1_1E/WOv42GsUu8I/AAAAAAAACLQ/u9m_q-6RmUQzgF3c-NURhz-aYU4sLXrZACLcB/s1600/DisplayExample.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="208" src="https://3.bp.blogspot.com/-vM84S7T1_1E/WOv42GsUu8I/AAAAAAAACLQ/u9m_q-6RmUQzgF3c-NURhz-aYU4sLXrZACLcB/s400/DisplayExample.PNG" width="400" /></a></div>
+<a href="https://3.bp.blogspot.com/-vM84S7T1_1E/WOv42GsUu8I/AAAAAAAACLQ/u9m_q-6RmUQzgF3c-NURhz-aYU4sLXrZACLcB/s1600/DisplayExample.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="208" src="https://3.bp.blogspot.com/-vM84S7T1_1E/WOv42GsUu8I/AAAAAAAACLQ/u9m_q-6RmUQzgF3c-NURhz-aYU4sLXrZACLcB/s400/DisplayExample.PNG" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <h2>9. Execute an FSM Model</h2>
@@ -726,6 +777,7 @@ To execute the Hello World finite state machine, expand the <i>Debug</i> control
 <a href="https://2.bp.blogspot.com/-llR69vF7A3A/WOv5JHgVfdI/AAAAAAAACLU/jwKMHNPSa0AdP61_caYuI9xYZiq4LS3-gCLcB/s1600/debug%2Bconf.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="126" src="https://2.bp.blogspot.com/-llR69vF7A3A/WOv5JHgVfdI/AAAAAAAACLU/jwKMHNPSa0AdP61_caYuI9xYZiq4LS3-gCLcB/s200/debug%2Bconf.PNG" width="200" />
 </a>
 </div>
+<br/>
 </p>
 
 <p>
@@ -739,7 +791,9 @@ Finally, click on <i>Debug</i>.
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://2.bp.blogspot.com/-YlUP5cLiPQw/WOwXjCC0PAI/AAAAAAAACLo/rMN3bjtnm7UqyCMnJG3aP4OpIKZ6UZimgCLcB/s1600/HellW-Debug.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="295" src="https://2.bp.blogspot.com/-YlUP5cLiPQw/WOwXjCC0PAI/AAAAAAAACLo/rMN3bjtnm7UqyCMnJG3aP4OpIKZ6UZimgCLcB/s400/HellW-Debug.PNG" width="400" /></a></div>
+<a href="https://2.bp.blogspot.com/-YlUP5cLiPQw/WOwXjCC0PAI/AAAAAAAACLo/rMN3bjtnm7UqyCMnJG3aP4OpIKZ6UZimgCLcB/s1600/HellW-Debug.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="295" src="https://2.bp.blogspot.com/-YlUP5cLiPQw/WOwXjCC0PAI/AAAAAAAACLo/rMN3bjtnm7UqyCMnJG3aP4OpIKZ6UZimgCLcB/s400/HellW-Debug.PNG" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <p>
@@ -757,7 +811,9 @@ Below you can see the animation of the model after stepping six times.
 
 <p>
 <div class="separator" style="clear: both; text-align: center;">
-<a href="https://1.bp.blogspot.com/-_sfd6_0O58A/WOwZuTwc0SI/AAAAAAAACL0/N8xfktZ-mJchHVe_2SanoXUziJCgni7ZwCLcB/s1600/DebugExe.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="222" src="https://1.bp.blogspot.com/-_sfd6_0O58A/WOwZuTwc0SI/AAAAAAAACL0/N8xfktZ-mJchHVe_2SanoXUziJCgni7ZwCLcB/s400/DebugExe.PNG" width="400" /></a></div>
+<a href="https://1.bp.blogspot.com/-_sfd6_0O58A/WOwZuTwc0SI/AAAAAAAACL0/N8xfktZ-mJchHVe_2SanoXUziJCgni7ZwCLcB/s1600/DebugExe.PNG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="222" src="https://1.bp.blogspot.com/-_sfd6_0O58A/WOwZuTwc0SI/AAAAAAAACL0/N8xfktZ-mJchHVe_2SanoXUziJCgni7ZwCLcB/s400/DebugExe.PNG" width="400" /></a>
+</div>
+<br/>
 </p>
 
 <p>
